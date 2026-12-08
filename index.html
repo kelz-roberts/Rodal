@@ -17,6 +17,13 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Rodal Anti-Slip Solutions" />
+<meta property="og:url" content="https://www.rodal.co.uk/" />
+<meta property="og:title" content="Anti-slip baths, shower trays &amp; floors | Rodal Anti-Slip Solutions" />
+<meta property="og:description" content="Anti-slip treatment for enamel baths, acrylic shower trays and hard floors, proven by HSE-standard pendulum testing. Trusted by the NHS, TfL and hotel groups." />
+<meta property="og:image" content="https://www.rodal.co.uk/assets/hero-poolside.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://www.rodal.co.uk/">
 <script type="application/ld+json">
 {
@@ -49,6 +56,7 @@
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header>
   <div class="wrap nav">
@@ -69,6 +77,7 @@
     </div>
   </div>
 </header>
+<main id="main">
 
 <!-- HERO -->
 <section class="hero" id="top" style="padding:0">
@@ -312,10 +321,10 @@
       <div class="accred"><span>FSB Member</span><span>SafeContractor Approved</span></div>
     </div>
     <form onsubmit="return rodalSubmit(event, 'enquirySent', 'Website enquiry')">
-      <div><label>Name</label><input required placeholder="Your name" /></div>
-      <div><label>Email</label><input type="email" required placeholder="you@company.com" /></div>
-      <div><label>Phone</label><input placeholder="Best number to reach you" /></div>
-      <div><label>How can we help?</label><textarea rows="4" placeholder="e.g. slippery tiled reception, pool surround, need a pendulum test..."></textarea></div>
+      <div><label for="enq-name">Name</label><input id="enq-name" required placeholder="Your name" /></div>
+      <div><label for="enq-email">Email</label><input id="enq-email" type="email" required placeholder="you@company.com" /></div>
+      <div><label for="enq-phone">Phone</label><input id="enq-phone" placeholder="Best number to reach you" /></div>
+      <div><label for="enq-msg">How can we help?</label><textarea id="enq-msg" rows="4" placeholder="e.g. slippery tiled reception, pool surround, need a pendulum test..."></textarea></div>
       <!-- Spam trap: hidden from people, filled in by bots. Submissions with
            this set are silently discarded. Not visible on the page. -->
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
@@ -330,6 +339,7 @@
 </section>
 
 <!-- FOOTER -->
+</main>
 <footer>
   <div class="wrap">
     <div class="foot">
@@ -339,7 +349,7 @@
         <div class="accred"><span>FSB</span><span>SafeContractor</span></div>
       </div>
       <div>
-        <h4>Services</h4>
+        <h2 class="foot-h">Services</h2>
         <a href="pendulum-slip-testing.html">Pendulum slip testing</a>
         <a href="anti-slip-treatments.html">Anti-slip floor treatments</a>
         <a href="anti-slip-tiles.html">Anti-slip tiles</a>
@@ -347,14 +357,14 @@
         <a href="anti-slip-bath-treatments.html">Bath &amp; shower tray treatments</a>
       </div>
       <div>
-        <h4>Company</h4>
+        <h2 class="foot-h">Company</h2>
         <a href="#why">Why Rodal</a>
         <a href="#clients">Our clients</a>
         <a href="knowledge.html">Knowledge Base</a>
         <a href="#contact">Contact</a>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="foot-h">Contact</h2>
         <a href="tel:08000029078">0800 002 9078</a>
         <a href="tel:01934822420">01934 822 420</a>
         <a href="mailto:info@rodal.co.uk">info@rodal.co.uk</a>
@@ -364,7 +374,7 @@
     <div class="foot-bottom">
       <span>© 2026 Rodal Anti-Slip Solutions Ltd. All rights reserved.</span>
       <span>Nationwide · Based in Banwell, UK</span>
-      <span>Registered in England and Wales, company number 04777149. Registered office: 4 Capricorn Centre, Cranes Farm Road, Basildon, Essex, SS14 3JJ.</span>
+      <span>Registered in England and Wales, company number 04777149. Registered office (not a trading address): 4 Capricorn Centre, Cranes Farm Road, Basildon, Essex, SS14 3JJ.</span>
     </div>
   </div>
 </footer>

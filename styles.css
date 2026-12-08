@@ -203,7 +203,7 @@ footer a:hover{color:#fff}
 .kb-card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:11px;transition:.2s}
 .kb-card:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(16,24,32,.1)}
 .kb-card .k{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-deep)}
-.kb-card h3{font-size:20px}
+.kb-card h2,.kb-card h3{font-size:20px}
 .kb-card p{color:var(--muted);font-size:15px}
 .kb-card .rlink{margin-top:auto;font-weight:800;color:var(--accent-deep);font-size:15px}
 
@@ -250,3 +250,28 @@ footer a:hover{color:#fff}
   /* on a phone, tap-to-call matters more than the quote button, which the hero repeats */
   .nav-cta .btn{display:none}
 }
+
+/* --- Accessibility: keyboard users ------------------------------------- */
+/* Without this, someone navigating by keyboard cannot see where they are. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible{
+  outline:3px solid var(--accent, #d7262f);
+  outline-offset:3px;
+  border-radius:4px;
+}
+/* Older browsers that do not support :focus-visible still get an outline. */
+a:focus, button:focus, input:focus, textarea:focus, select:focus{ outline-offset:3px }
+
+/* Skip link: hidden until focused, then the first thing a keyboard user reaches. */
+.skip-link{
+  position:absolute; left:-9999px; top:0; z-index:9999;
+  background:#fff; color:#111; padding:12px 18px;
+  font-weight:800; border-radius:0 0 8px 0; text-decoration:none;
+}
+.skip-link:focus{ left:0 }
+
+.foot-h{color:#fff;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
